@@ -178,8 +178,9 @@ section h2 {
 }
 
 .work-card {
-  display: block;
-  overflow: hidden;
+    display: block;
+    position: relative;
+    overflow: hidden;
 }
 
 .work-card:first-child {
@@ -193,6 +194,22 @@ section h2 {
   background: var(--graphite);
   filter: grayscale(100%);
   transition: 0.5s;
+}
+
+.work-card::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background: linear-gradient(
+        to top,
+        rgba(0, 0, 0, 0.65),
+        rgba(0, 0, 0, 0.20) 35%,
+        transparent 75%
+    );
+    pointer-events: none;
 }
 
 .work-card:hover img {
