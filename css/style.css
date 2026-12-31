@@ -396,3 +396,20 @@ img {
     height: auto;
     object-fit: contain;
 }
+
+/* MOBILE OVERFLOW TEST */
+
+html,
+body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+.header,
+.navigation,
+main,
+footer {
+    width: 100%;
+    max-width: 100%;
+}
