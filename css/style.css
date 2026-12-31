@@ -379,3 +379,20 @@ footer {
     max-width: 360px;
 }
 }
+
+/* RESPONSIVE IMAGE FIX */
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.project-image,
+.process-image,
+.experiment-image {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
